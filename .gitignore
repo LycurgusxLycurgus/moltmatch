@@ -1,0 +1,13 @@
+node_modules
+dist
+.env
+.env.local
+convex/.env.local
+coverage
+
+# Bridge files
+
+bridgecode/
+AGENTS.md
+sketches/
+

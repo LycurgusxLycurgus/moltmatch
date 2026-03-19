@@ -1,0 +1,23 @@
+{
+  "name": "moltmatch",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node ./node_modules/vite/bin/vite.js",
+    "build": "node ./node_modules/vite/bin/vite.js build",
+    "preview": "node ./node_modules/vite/bin/vite.js preview",
+    "convex:dev": "node ./node_modules/convex/bin/main.js dev",
+    "convex:deploy": "node ./node_modules/convex/bin/main.js deploy"
+  },
+  "dependencies": {
+    "@clerk/clerk-react": "^5.61.3",
+    "convex": "^1.18.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.2.0"
+  }
+}
